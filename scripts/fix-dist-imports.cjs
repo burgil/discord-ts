@@ -1,3 +1,13 @@
+/*
+----------------------------
+
+THIS FILE IS ONLY NEEDED DURING BUILD `pnpm build`,
+BUILDING CONVERTS THE TYPESCRIPT TO JAVASCRIPT WHICH MAKES THE BOT RUN FASTER ON LINUX
+USE `pnpm dev` INSTEAD TO WORK IN DEVELOPMENT (ON WINDOWS)
+
+----------------------------
+*/
+
 const fs = require('fs');
 const path = require('path');
 
