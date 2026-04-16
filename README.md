@@ -26,6 +26,6 @@ Hey there! 🚀 Ready to build an awesome Discord bot? This template gives you a
 
 ## Let's Build!
 
-Dive into `src/index.ts` and unleash your creativity. Add commands, handle events, integrate APIs—sky's the limit! Head to the [discord.js guide](https://discord.js.org/#/docs/discord.js/main/general/welcome) for epic docs.
+Dive into `src/index.ts` and unleash your creativity. Add commands, handle events, integrate APIs-sky's the limit! Head to the [discord.js guide](https://discord.js.org/#/docs/discord.js/main/general/welcome) for epic docs.
 
 Got questions? Open an issue or hit me up. Happy botting! 🤖✨
